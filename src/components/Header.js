@@ -1,1 +1,1 @@
-console.log("Original header");
+console.log("Red themed header");
