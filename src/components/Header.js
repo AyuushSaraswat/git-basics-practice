@@ -1,1 +1,1 @@
-console.log("Red themed header");
+console.log("Blue themed header");
